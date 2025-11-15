@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function content(){
+            let data="name <input type='text' name='name' > <br> 'Comment' <textarea rows='5' cols='80'><textarea> <br><input type='submit' value='post comment'>"
+                
+                document.getElementById(mylocation).innerHTML=data;
+
+        }
+    </script>
+    <form name="myform">
+        <input type="button" value="comment" onclick="content()">
+        <div id="mylocation"></div>
+    </form>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Validation</title>
+</head>
+<body>
+
+<script>
+    function validateLogin() {
+        let email = document.myform.userEmail.value;
+        let pass = document.myform.userPass.value;
+        let msg;
+
+        if (email === "admin@gmail.com" && pass === "admin@123") {
+            msg = "Login Successful ✅";
+        } else {
+            msg = "Invalid Email or Password ❌";
+        }
+
+        document.getElementById("loginStatus").innerText = msg;
+    }
+</script>
+
+<form name="myform">
+    Email: <input type="text" name="userEmail"><br><br>
+    Password: <input type="password" name="userPass"><br><br>
+    <input type="button" value="Login" onclick="validateLogin()">
+</form>
+
+<p>Status: <span id="loginStatus">Not Checked</span></p>
+
+</body>
+</html>

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function getdata(x,y,callback){
+            document.write("ultiplication of numbers is  :"+(x)+"and"+y+ "is" +(x*y)+"<br><br>");
+            callback();
+           
+        }
+        function showdata(){
+            document.write('this is the showdata() method execute');
+        }
+        function hahah(){
+            document.write('hahahah')
+        }
+        getdata(20, 30,showdata,hahah);
+    </script>
+</body>
+</html>

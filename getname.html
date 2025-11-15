@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function totalelements(){
+            let allgenders=document.getElementsByName("gender")
+            console.log("total genders"+allgenders.length);
+            
+        }
+
+
+    </script>
+    <form>
+        male : <input type="radio" name="gender" value="male" />
+        female : <input type="radio" name="gender" value="female" />
+        
+        
+
+        <input type="button" onclick="totalelements()" value="total genders"/>
+    </form>
+</body>
+</html>
